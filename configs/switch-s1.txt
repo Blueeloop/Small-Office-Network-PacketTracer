@@ -1,0 +1,36 @@
+hostname S1
+!
+no ip domain-lookup
+service password-encryption
+!
+vlan 10
+ name STAFF
+!
+vlan 20
+ name GUEST
+!
+interface FastEthernet0/1
+ description Staff PC
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+!
+interface FastEthernet0/2
+ description Staff PC
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+!
+interface FastEthernet0/11
+ description Guest AP or Guest PC
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+!
+interface GigabitEthernet0/1
+ description Trunk to R1
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20
+!
+end
+write memory

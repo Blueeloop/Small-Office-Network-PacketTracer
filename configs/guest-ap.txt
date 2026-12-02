@@ -1,0 +1,14 @@
+Device: Packet Tracer Access Point / Wireless Router (AP mode)
+Port to switch: Ethernet connected to S1 Fa0/11 (VLAN 20 access)
+
+Wireless settings:
+- SSID: Guest-WiFi
+- SSID broadcast: Enabled
+- Security: WPA2-PSK
+- Passphrase: GuestNet!2026
+- VLAN/Network: Guest segment (192.168.20.0/24 via DHCP)
+
+Notes:
+- Use a strong passphrase in a real deployment.
+- Keep the AP management interface on a separate management network in production.
+- Disable WPS and change default admin credentials before deployment.
