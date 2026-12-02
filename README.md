@@ -57,7 +57,9 @@ The design uses two VLANs connected through an 802.1Q trunk to a router-on-a-sti
 | `configs/switch-s1.txt` | VLAN, access port, and trunk configuration. |
 | `configs/guest-ap.txt` | Guest wireless configuration reference. |
 | `topology/topology.md` | Logical topology and port plan. |
+| `docs/packet-tracer-build-guide.md` | Step-by-step build, configuration, and verification workflow. |
 | `verification/verification.md` | Expected verification commands and outcomes. |
+| `verification/README.md` | Required screenshot evidence and filenames. |
 | `docs/design-notes.md` | Design decisions and assumptions. |
 
 ## Verification
@@ -72,6 +74,6 @@ The lab is considered working when:
 
 ## Assumptions
 
-- This repository contains the lab design, configuration references, and verification checklist. Add the `.pkt` file to `topology/` when sharing the Packet Tracer source.
+- This repository contains the lab design, configuration references, build guide, and verification checklist. Add `topology/office-network.pkt` and the screenshots listed in `verification/README.md` when the Packet Tracer lab is built.
 - Interface names follow a common ISR/Catalyst Packet Tracer layout and may need adjustment for a different device model.
 - The guest network is logically separated by VLAN; production deployments should also add ACLs or firewall rules to restrict guest access to internal resources.
